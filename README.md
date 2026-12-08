@@ -6,7 +6,7 @@ made-up ("decoy") ones. Each reaction is treated as a graph: a
 **Condensed Graph of Reaction (CGR)**, which merges reactants and products
 into one graph that marks the bonds that form and break.
 
-> Thesis: An instrument for predicting the feasibility of organic reactions for retrosynthesis, Kazan Federal University, 2020. Author: Rustem Musaev.
+> Thesis: An instrument for predicting the feasibility of organic reactions for retrosynthesis, Kazan Federal University, 2021. Author: Rustem Musaev.
 
 ## How it works
 
